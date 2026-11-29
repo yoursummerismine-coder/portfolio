@@ -30,7 +30,7 @@ export default function ProjectPage({ project }) {
         <div className="project-description">{project.subtitle && project.group === "commercials" && <p>{project.subtitle}</p>}{project.description && <p>{project.description}</p>}{!project.watchUrl && <p className="availability">Film link coming soon</p>}</div>
       </div>
 
-      {project.stills && <StillGallery project={project} />}
+      {project.stills && (project.watchUrl || project.stills.length > 1) && <StillGallery project={project} />}
 
       <nav className="project-pagination" aria-label="More projects">
         <div>{previous && <a href={`#/work/${previous.key}`}><Arrow direction="left" /><span><small>Previous</small>{previous.title}</span></a>}</div>

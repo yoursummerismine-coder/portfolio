@@ -18,7 +18,7 @@ const commercialProjects = COMMERCIALS.map((work) => ({
 }));
 
 // Intrinsic lead-still sizes, measured from the existing files (not a forced crop).
-const FILM_FRAMES = { 1: [1206, 651], 2: [3456, 1852], 3: [2466, 1760], 4: [2200, 943] };
+const FILM_FRAMES = { 1: [1206, 651], 2: [3456, 1852], 3: [2466, 1760], 4: [2200, 943], 5: [2048, 858] };
 
 const filmProjects = FILMS.map((film) => ({
   ...film,
