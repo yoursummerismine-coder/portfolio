@@ -1,5 +1,10 @@
 # Kyujin Portfolio — Dark Archive
 
+## AI Work 섹션 삭제 — 2026-11-29
+
+- AI Work 메뉴·목록·상세와 Archive의 해당 작품 17건을 제거하고, 해당 섹션 전용 영상·스틸·포스터를 공개 자산에서 삭제한다.
+- 이전 AI Work 목록·상세 주소는 사이트의 기본 동작으로 홈을 연다. Films와 Commercials에서 분류한 기존 작품 및 크레딧은 각 페이지에서 계속 제공한다.
+
 ## AI Work 작품명 개정 — 2026-11-10
 
 - 사용자 위임: `AI Study`로 일괄 표시된 영상 17개를 직접 확인하고 개별 제목으로 수정·배포한다. 기존 제목이 있는 다른 작품과 원본 미디어는 유지한다.
@@ -59,13 +64,13 @@
 - 목적: 최규진의 실제 영상·스틸·참여 크레딧을 작품 중심으로 보여주는 개인 포트폴리오.
 - 팔레트: charcoal `#141514`, media black `#0d0e0d`, text `#e8e7e2`, secondary `#a2a3a0`, hairline `#30322f`. 색상 강조·그라디언트·새 이미지 필터 없이 작품 자체의 색을 살린다.
 - 글꼴: Helvetica Neue / Arial / 한국어 시스템 산세리프. 워드마크 64px·700, 메뉴 16px, 페이지 제목 28px, 작품명 15–18px, 역할·캡션 12–14px. 모노스페이스·금색 포커스 레일은 새 화면에 사용하지 않는다.
-- 구조: 데스크톱 왼쪽 고정 레일 약 21%, 오른쪽 작품 영역. 좌상단 `KYUJIN / CHOI.` 워드마크. 주 메뉴 `Archive / Commercials / Films / AI Work / Crew`, 하단 `About / Contact / Seoul, South Korea`.
+- 구조: 데스크톱 왼쪽 고정 레일 약 21%, 오른쪽 작품 영역. 좌상단 `KYUJIN / CHOI.` 워드마크. 주 메뉴 `Archive / Commercials / Films / Crew`, 하단 `About / Contact / Seoul, South Korea`.
 - 홈: 2026-10-20 개정이 우선한다. 이전 버전은 `/hero.jpg`와 소개 문장을 사용했으며 파일은 보존한다.
-- 목록: Archive·AI Work는 3열, Commercials·Films는 큰 2열. 모바일은 1열, 태블릿 Archive·AI Work는 2열. 이미지 원본 비율을 유지하고, 제목·연도·역할은 항상 표시한다.
-- 상세: 뒤로 가기 → 제목/역할 → 클릭 시 로드되는 YouTube 또는 로컬 비디오 → 기존 메타데이터/설명 → 전체 스틸 갤러리 → 이전/다음 작품. YouTube 외부 링크는 항상 제공한다.
+- 목록: Archive는 3열, Commercials·Films는 큰 2열. 모바일은 1열, 태블릿에서 Archive는 2열. 이미지 원본 비율을 유지하고, 제목·연도·역할은 항상 표시한다.
+- 상세: 뒤로 가기 → 제목/역할 → 클릭 시 로드되는 YouTube 또는 대표 스틸 → 기존 메타데이터/설명 → 전체 스틸 갤러리 → 이전/다음 작품. 영상이 공개된 작품에는 YouTube 외부 링크를 제공한다.
 - 상태: 실제 영상 재생, 키보드·Escape·포커스 복원을 지원하는 스틸 뷰어, 모바일 메뉴, 브라우저 뒤로 가기가 작동해야 한다.
-- 콘텐츠 보존: 기존 `src/data.js`의 배열·영상 URL·스틸·설명·크레딧을 유지한다. 기존 `public/` 47개 파일을 해시로 대조하고 수정·삭제하지 않는다. AI 포스터는 원본 비디오에서 추출한 별도 JPEG 사본만 추가한다.
-- 기존 주소: `#/crew`, `#/career`, `#films`, `#commercials`, `#ai-work`, `#about`, `#contact` 호환. 새 상세는 `#/work/<key>`.
+- 콘텐츠 보존: 운영 중인 작품과 크레딧의 데이터 및 미디어를 사용자가 요청한 범위에서만 수정한다.
+- 기존 주소: `#/crew`, `#/career`, `#films`, `#commercials`, `#about`, `#contact` 호환. 작품 상세는 `#/work/<key>`.
 - 접근성: 44px 이상 터치 버튼, 명확한 포커스, 키보드 메뉴/뷰어, reduced motion, 장식 없는 정상 대비. 모든 컨트롤은 실제 HTML이다.
 
 ### 시안과 허용 문구

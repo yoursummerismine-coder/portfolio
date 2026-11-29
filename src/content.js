@@ -1,10 +1,9 @@
-import { AI_WORKS, COMMERCIALS, FILMS } from "./data";
+import { COMMERCIALS, FILMS } from "./data";
 
 export const CATEGORIES = [
   { id: "archive", label: "Archive" },
   { id: "commercials", label: "Commercials" },
   { id: "films", label: "Films" },
-  { id: "ai-work", label: "AI Work" },
   { id: "crew", label: "Crew" },
 ];
 
@@ -34,26 +33,7 @@ const filmProjects = FILMS.map((film) => ({
   aspect: `${FILM_FRAMES[film.id][0]} / ${FILM_FRAMES[film.id][1]}`,
 }));
 
-const aiProjects = AI_WORKS.map((work) => {
-  const [imageWidth, imageHeight] = (work.aspect || "16 / 9").split("/").map(Number);
-  const poster = work.poster || work.src.replace("/ai/", "/ai/posters/").replace(/\.mp4$/, ".jpg");
-  return {
-    ...work,
-    key: `ai-${work.id}`,
-    group: "ai-work",
-    groupLabel: "AI Work",
-    category: "AI Work",
-    role: "AI Artist",
-    subtitle: work.tools || "Generative moving image",
-    thumbnail: poster,
-    poster,
-    imageAlt: `Poster for ${work.title}`,
-    imageWidth,
-    imageHeight,
-  };
-});
-
-export const PROJECTS = [...commercialProjects, ...filmProjects, ...aiProjects];
+export const PROJECTS = [...commercialProjects, ...filmProjects];
 
 export function getProjects(group) {
   return group === "archive" ? PROJECTS : PROJECTS.filter((project) => project.group === group);

@@ -5,7 +5,7 @@ import ProjectPage from "./pages/ProjectPage";
 import { HomePage, GalleryPage, CrewPage, AboutPage, ContactPage } from "./pages/IndexPages";
 import "./styles.css";
 
-const GALLERY_ROUTES = new Set(["archive", "commercials", "films", "ai-work"]);
+const GALLERY_ROUTES = new Set(["archive", "commercials", "films"]);
 
 function parseRoute(hash) {
   let path = hash.replace(/^#\/?/, "").replace(/\/$/, "");
@@ -14,7 +14,7 @@ function parseRoute(hash) {
     const project = getProject(path.slice(5));
     if (project) return { page: "project", active: project.group, project, title: project.title };
   }
-  if (GALLERY_ROUTES.has(path) || ["crew", "about", "contact"].includes(path)) return { page: path, active: path, title: path === "ai-work" ? "AI Work" : path.charAt(0).toUpperCase() + path.slice(1) };
+  if (GALLERY_ROUTES.has(path) || ["crew", "about", "contact"].includes(path)) return { page: path, active: path, title: path.charAt(0).toUpperCase() + path.slice(1) };
   return { page: "home", active: "", title: "Cinematographer · AI Artist" };
 }
 

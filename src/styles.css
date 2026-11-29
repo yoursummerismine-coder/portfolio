@@ -99,7 +99,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--text); outline-
 .project-header h1 + p { margin: 10px 0 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .project-header .meta-separator { margin: 0 8px; }
 .project-header-role { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; text-align: right; }
-.project-player, .local-player { width: 100%; background: var(--media); }
+.project-player { width: 100%; background: var(--media); }
 .project-player iframe { display: block; width: 100%; height: 100%; border: 0; }
 .video-poster { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: var(--media); }
 .video-poster > img { width: 100%; height: 100%; object-fit: contain; }
@@ -108,7 +108,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--text); outline-
 .video-poster:hover .video-play-circle { background: rgba(12,13,12,.6); }
 .video-play-circle .play-icon { margin-left: 3px; }
 .watch-link { margin: 6px 0 2px; color: var(--muted); font-size: 12px; }
-.local-player video { display: block; width: 100%; height: 100%; object-fit: contain; }
 .project-cover { margin: 0; }
 .project-cover img { width: 100%; height: auto; }
 .project-information { display: grid; grid-template-columns: minmax(200px, .8fr) minmax(0, 1.4fr); gap: 40px; padding: 24px 0; margin-top: 20px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
