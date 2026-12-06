@@ -68,7 +68,7 @@ export const FILMS = [
     title: "X를 정리하는 문제",
     category: "Short Film",
     year: "2027 (Expected)",
-    role: "Director of Photography · DI Colorist",
+    role: "Director of Photography · DI Colorist · Co-Editor",
     director: "강은규",
     format: "Digital — ARRI ALEXA Mini",
     duration: "In Post-Production",
