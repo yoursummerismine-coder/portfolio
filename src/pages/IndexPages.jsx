@@ -31,7 +31,7 @@ export function CrewPage() {
   return (
     <section aria-labelledby="page-title">
       <header className="page-heading"><h1 id="page-title">Crew</h1><p>{FILMOGRAPHY.length} selected credits</p></header>
-      <div className="crew-intro"><h2>Filmography</h2><p>Camera department, cinematography, lighting and direction · 2020—2026</p></div>
+      <div className="crew-intro"><h2>Filmography</h2><p>Camera department, cinematography, lighting and direction</p></div>
       <div className="crew-table" role="list">
         {FILMOGRAPHY.map((item) => (
           <article className="crew-row" role="listitem" key={item.id}>

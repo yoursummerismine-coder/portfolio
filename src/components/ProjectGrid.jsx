@@ -9,7 +9,7 @@ export default function ProjectGrid({ projects, large = false }) {
             </div>
             <div className="project-caption">
               <div className="project-title-row"><h2>{project.title}</h2><span>{project.year}</span></div>
-              {project.subtitle && <p className="project-card-subtitle">{project.subtitle}</p>}
+              {(project.subtitle || project.cardLabel) && <p className="project-card-subtitle">{[project.subtitle, project.cardLabel].filter(Boolean).join(" · ")}</p>}
               <p className="project-card-role">{project.role}</p>
             </div>
           </a>
