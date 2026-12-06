@@ -72,7 +72,7 @@ export const FILMS = [
     director: "강은규",
     format: "Digital — ARRI ALEXA Mini",
     duration: "In Post-Production",
-    stills: ["/stills/x-01.jpg", "/stills/x-02.jpg", "/stills/x-03.jpg", "/stills/x-04.jpg", "/stills/x-05.jpg"],
+    stills: ["/stills/x-01.jpg", "/stills/x-02.jpg", "/stills/x-03.jpg", "/stills/x-04.jpg", "/stills/x-05.jpg", "/stills/x-06.jpg", "/stills/x-07.jpg", "/stills/x-08.jpg", "/stills/x-09.jpg", "/stills/x-10.jpg", "/stills/x-11.jpg", "/stills/x-12.jpg", "/stills/x-13.jpg", "/stills/x-14.jpg"],
     watchUrl: null,
   },
   {
