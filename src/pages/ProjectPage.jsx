@@ -27,7 +27,7 @@ export default function ProjectPage({ project }) {
 
       <div className="project-information">
         <dl className="project-facts">{facts.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
-        <div className="project-description">{project.subtitle && project.group === "commercials" && <p>{project.subtitle}</p>}{project.description && <p>{project.description}</p>}{!project.watchUrl && <p className="availability">Film link coming soon</p>}</div>
+        <div className="project-description">{project.subtitle && project.group === "commercials" && <p>{project.subtitle}</p>}{project.description && <p>{project.description}</p>}{!project.watchUrl && project.showFilmAvailability !== false && <p className="availability">Film link coming soon</p>}</div>
       </div>
 
       {project.stills && (project.watchUrl || project.stills.length > 1) && <StillGallery project={project} />}

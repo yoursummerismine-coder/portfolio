@@ -125,8 +125,8 @@ export const FILMS = [
     description:
       "Fluorescent corridors and muted daylight frame quiet acts of care and loss. The camera holds its distance — observing rather than intruding — finding meaning in the objects people carry and the spaces they pass through.",
     stills: STILLS_TC,
-    watchUrl: "https://youtu.be/j2Ym8KJnWGk?si=Zrtgty2UYI4Z7iq6",
-    watchLabel: "Watch on YouTube",
+    watchUrl: null,
+    showFilmAvailability: false,
   },
   {
     id: 3,
