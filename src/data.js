@@ -179,11 +179,23 @@ const filmCredits = FILMS.map((film) => ({
   role: film.role,
   director: film.director ?? "—",
   format: film.category,
+  projectKey: `film-${film.id}`,
   watchUrl: film.watchUrl ?? null,
+}));
+
+const commercialCredits = COMMERCIALS.map((work) => ({
+  id: `commercial-${work.id}`,
+  title: work.title,
+  titleEn: work.subtitle,
+  year: work.year,
+  role: work.role,
+  director: "—",
+  format: `Commercial · ${work.brand}`,
+  projectKey: work.id,
 }));
 
 // Use the year at the beginning of the public date label. Preserve the
 // editorial order within each year; place undated credits after dated work.
-export const FILMOGRAPHY = [...filmCredits, ...CREW_CREDITS].sort(
+export const FILMOGRAPHY = [...filmCredits, ...CREW_CREDITS, ...commercialCredits].sort(
   (a, b) => (Number.parseInt(b.year, 10) || 0) - (Number.parseInt(a.year, 10) || 0),
 );

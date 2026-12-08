@@ -36,7 +36,11 @@ export function CrewPage() {
         {FILMOGRAPHY.map((item) => (
           <article className="crew-row" role="listitem" key={item.id}>
             <p className="crew-year">{item.year}</p>
-            <div className="crew-work"><h3>{item.watchUrl ? <a href={item.watchUrl} target="_blank" rel="noreferrer">{item.title}<Arrow /></a> : item.title}{item.titleEn && <span>{item.titleEn}</span>}</h3><p>{item.format}{item.director !== "—" ? ` · Dir. ${item.director}` : ""}</p></div>
+            <div className="crew-work"><h3>{item.projectKey ? (
+              <a href={`#/work/${item.projectKey}`}>{item.title}<Arrow /></a>
+            ) : item.watchUrl ? (
+              <a href={item.watchUrl} target="_blank" rel="noreferrer">{item.title}<Arrow /></a>
+            ) : item.title}{item.titleEn && <span>{item.titleEn}</span>}</h3><p>{item.format}{item.director !== "—" ? ` · Dir. ${item.director}` : ""}</p></div>
             <p className="crew-role">{item.role}</p>
           </article>
         ))}
