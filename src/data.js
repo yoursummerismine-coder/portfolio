@@ -146,16 +146,14 @@ export const FILMS = [
   },
 ];
 
-export const FILMOGRAPHY = [
+const CREW_CREDITS = [
   { id: 22, title: "베스트슬립 Z10 블랙 모션베드", titleEn: "", year: "2026", role: "AC", director: "—", format: "Commercial", watchUrl: "https://www.youtube.com/watch?v=UiSyvvFMKQQ" },
   { id: 21, title: "마르디 메크르디 × 세븐틴 정한", titleEn: "", year: "2026", role: "AC", director: "—", format: "Campaign", watchUrl: "https://www.instagram.com/p/Dd7kqitD4BT/" },
   { id: 20, title: "아이우에오", titleEn: "A I W E O", year: "2026", role: "2nd AC", director: "—", format: "Music Video", watchUrl: "https://youtu.be/awlTdqgNRf0" },
-  { id: 1, title: "이봉", titleEn: "Ear Candle", year: "2027 (Expected)", role: "Director of Photography", director: "Park Jinyeong", format: "Short Film" },
   { id: 2, title: "쿠쿠 리네이처 메디킨하이", titleEn: "", year: "2026", role: "3rd AC", director: "—", format: "Commercial", watchUrl: "https://youtu.be/hMEBRDtd_BQ" },
   { id: 3, title: "누가 내 십자가를 훔쳐갔는가?", titleEn: "", year: "2025", role: "3rd AC", director: "—", format: "Feature Film" },
   { id: 4, title: "[MV] 유라 (youra) - 1993년", titleEn: "", year: "2025", role: "3rd AC", director: "—", format: "Music Video", watchUrl: "https://youtu.be/yku7P10DqRc" },
   { id: 19, title: "물고기도 숨을 쉰다", titleEn: "", year: "2024", role: "Assistant Director", director: "—", format: "Short Film" },
-  { id: 5, title: "쓰레기통", titleEn: "Trash Can", year: "2024", role: "Director of Photography", director: "Kim Boae", format: "Short Film" },
   { id: 6, title: "스카이 스위트 한강브릿지 서울", titleEn: "", year: "2024", role: "3rd AC", director: "—", format: "Commercial" },
   { id: 7, title: "힙지로딕댱인2 | EP16. 속성소개팅 (ENG SUB) 'HIPJIRO WORKERS' EP16. Quick Blind Date", titleEn: "", year: "2024", role: "3rd Assistant Director", director: "—", format: "Web Drama", watchUrl: "https://youtu.be/bOL6O_E-crM" },
   { id: 8, title: "KNOCKONMYDOOR '천재 아니 바보 (Genius no Fool)’ Official M/V", titleEn: "", year: "2024", role: "2nd AC", director: "—", format: "Music Video", watchUrl: "https://youtu.be/YbRmHyu3aBU" },
@@ -163,10 +161,28 @@ export const FILMOGRAPHY = [
   { id: 10, title: "[2023 무비히어로 캠페인 영상] 궐한자에게 권리란 없다. (With 궐사대장 박성웅)", titleEn: "", year: "2023", role: "Assistant Director", director: "—", format: "Campaign", watchUrl: "https://youtu.be/lBRC4-yV1KA" },
   { id: 11, title: "막세판", titleEn: "", year: "2023", role: "2nd AC", director: "—", format: "Short Film" },
   { id: 12, title: "얼씨구", titleEn: "", year: "2023", role: "3rd AC", director: "—", format: "Short Film" },
-  { id: 13, title: "귤박스를 처리하는 방법", titleEn: "How to Dispose of Tangerine Box", year: "2023", role: "Gaffer", director: "Cha Hyunseo", format: "Short Film" },
   { id: 14, title: "좋아요", titleEn: "", year: "2022", role: "Director of Photography", director: "—", format: "Short Film" },
   { id: 15, title: "나의 연필은 무기가 되어", titleEn: "", year: "2022", role: "Set Helper", director: "—", format: "Short Film" },
   { id: 16, title: "5월이란?", titleEn: "", year: "2022", role: "Gaffer", director: "—", format: "Documentary" },
   { id: 17, title: "낚시", titleEn: "", year: "2022", role: "3rd AC", director: "—", format: "Short Film" },
   { id: 18, title: "잔아 박물관 홍보 영상", titleEn: "", year: "2020", role: "Director · DP · Editor", director: "—", format: "Viral Video" },
 ];
+
+const CREW_FILM_IDS = { 1: 1, 2: 5, 3: 13, 4: 23, 5: 24 };
+
+const filmCredits = FILMS.map((film) => ({
+  id: CREW_FILM_IDS[film.id] ?? `film-${film.id}`,
+  title: film.titleKr ?? film.title,
+  titleEn: film.titleKr ? film.title : "",
+  year: film.year,
+  role: film.role,
+  director: film.director ?? "—",
+  format: film.category,
+  watchUrl: film.watchUrl ?? null,
+}));
+
+// Use the year at the beginning of the public date label. Preserve the
+// editorial order within each year when more precise dates aren't available.
+export const FILMOGRAPHY = [...filmCredits, ...CREW_CREDITS].sort(
+  (a, b) => parseInt(b.year, 10) - parseInt(a.year, 10),
+);
