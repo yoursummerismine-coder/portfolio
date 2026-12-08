@@ -31,13 +31,16 @@ const STILLS_ICARUS = [
   "/stills/icarus-08.jpg",
 ];
 
+const NEW_BALANCE_WINTER = "NewBalance X Winter";
+
 export const COMMERCIALS = [
   {
     id: "new-balance-winter-escape",
     title: "The Raw Iconic",
     subtitle: "이스케이프 바람막이",
     officialTitle: "뉴발란스 | The raw iconic 이스케이프 바람막이",
-    brand: "New Balance × WINTER",
+    brand: NEW_BALANCE_WINTER,
+    cardLabel: NEW_BALANCE_WINTER,
     year: "2026",
     role: "AI Background Cleanup · AC",
     image: "/commercials/new-balance-winter-escape.jpg",
@@ -51,7 +54,8 @@ export const COMMERCIALS = [
     title: "Flying77 Goose Down",
     subtitle: "Boundless, from city to outdoors",
     officialTitle: "뉴발란스 l Flying77 Goose down l boundless, from city to outdoors WINTER (Main)",
-    brand: "New Balance × WINTER",
+    brand: NEW_BALANCE_WINTER,
+    cardLabel: NEW_BALANCE_WINTER,
     year: "2026",
     role: "AI Background Cleanup · AC",
     image: "/commercials/new-balance-winter-flying77.jpg",
