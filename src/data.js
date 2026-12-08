@@ -166,6 +166,7 @@ const CREW_CREDITS = [
   { id: 16, title: "5월이란?", titleEn: "", year: "2022", role: "Gaffer", director: "—", format: "Documentary" },
   { id: 17, title: "낚시", titleEn: "", year: "2022", role: "3rd AC", director: "—", format: "Short Film" },
   { id: 18, title: "잔아 박물관 홍보 영상", titleEn: "", year: "2020", role: "Director · DP · Editor", director: "—", format: "Viral Video" },
+  { id: 25, title: "Cleaning", titleEn: "", year: "Unreleased", role: "Director of Photography", director: "—", format: "Film" },
 ];
 
 const CREW_FILM_IDS = { 1: 1, 2: 5, 3: 13, 4: 23, 5: 24 };
@@ -182,7 +183,7 @@ const filmCredits = FILMS.map((film) => ({
 }));
 
 // Use the year at the beginning of the public date label. Preserve the
-// editorial order within each year when more precise dates aren't available.
+// editorial order within each year; place undated credits after dated work.
 export const FILMOGRAPHY = [...filmCredits, ...CREW_CREDITS].sort(
-  (a, b) => parseInt(b.year, 10) - parseInt(a.year, 10),
+  (a, b) => (Number.parseInt(b.year, 10) || 0) - (Number.parseInt(a.year, 10) || 0),
 );
