@@ -109,8 +109,8 @@ export const FILMS = [
     stillAspect: "2940 / 1260",
     stillWidth: "2200",
     stillHeight: "943",
-    watchUrl: "https://youtu.be/uwBzUv7cuFs",
-    watchLabel: "Watch on YouTube",
+    watchUrl: null,
+    showFilmAvailability: false,
   },
   {
     id: 2,
