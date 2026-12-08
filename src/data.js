@@ -166,7 +166,7 @@ const CREW_CREDITS = [
   { id: 16, title: "5월이란?", titleEn: "", year: "2022", role: "Gaffer", director: "—", format: "Documentary" },
   { id: 17, title: "낚시", titleEn: "", year: "2022", role: "3rd AC", director: "—", format: "Short Film" },
   { id: 18, title: "잔아 박물관 홍보 영상", titleEn: "", year: "2020", role: "Director · DP · Editor", director: "—", format: "Viral Video" },
-  { id: 25, title: "Cleaning", titleEn: "", year: "Unreleased", role: "Director of Photography", director: "—", format: "Film" },
+  { id: 25, title: "Cleaning", titleEn: "", year: "2026 (Unreleased)", role: "Director of Photography", director: "—", format: "Film" },
 ];
 
 const CREW_FILM_IDS = { 1: 1, 2: 5, 3: 13, 4: 23, 5: 24 };
