@@ -2,8 +2,8 @@ import { COMMERCIALS, FILMS } from "./data";
 
 export const CATEGORIES = [
   { id: "archive", label: "Archive" },
-  { id: "commercials", label: "Commercials" },
   { id: "films", label: "Films" },
+  { id: "commercials", label: "Commercials" },
   { id: "crew", label: "Crew" },
 ];
 
@@ -33,7 +33,13 @@ const filmProjects = FILMS.map((film) => ({
   aspect: `${FILM_FRAMES[film.id][0]} / ${FILM_FRAMES[film.id][1]}`,
 }));
 
-export const PROJECTS = [...commercialProjects, ...filmProjects];
+const archiveLeadKeys = new Set(["film-5", "film-1"]);
+
+export const PROJECTS = [
+  ...filmProjects.filter(({ key }) => archiveLeadKeys.has(key)),
+  ...commercialProjects,
+  ...filmProjects.filter(({ key }) => !archiveLeadKeys.has(key)),
+];
 
 export function getProjects(group) {
   return group === "archive" ? PROJECTS : PROJECTS.filter((project) => project.group === group);
